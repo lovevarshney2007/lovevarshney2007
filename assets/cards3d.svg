@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="658" viewBox="0 0 900 658" role="img" aria-label="Twelve floating 3D project cards">
+<rect x="1" y="1" width="898" height="656" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<text x="26" y="38" font-size="16" fill="#2a9d8f">$ ls ~/projects --3d</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="0.00s" repeatCount="indefinite"/><g transform="translate(148 124) skewY(3.2) scale(0.97 1) translate(-148 -124)">
+<rect x="21" y="72" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="17.5" y="68" width="268" height="120" rx="10" fill="#e76f51" opacity="0.35"/>
+<rect x="14" y="64" width="268" height="120" rx="10" fill="#161b22" stroke="#e76f51" stroke-width="1.5"/>
+<rect x="14" y="64" width="268" height="7" rx="3" fill="#e76f51"/>
+<text x="30" y="98" font-size="11" fill="#e76f51">01/12</text>
+<text x="30" y="122" font-size="15" font-weight="700" fill="#e9c46a">NextGen Assessment</text>
+<text x="30" y="146" font-size="12" fill="#c9d1d9">54 REST APIs, 300+ candidates</text>
+<text x="30" y="166" font-size="11.5" fill="#8b949e">Node  Express  MongoDB  Redis</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="0.45s" repeatCount="indefinite"/><g transform="translate(450 124) skewY(0) scale(1 1) translate(-450 -124)">
+<rect x="323" y="72" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="319.5" y="68" width="268" height="120" rx="10" fill="#e9a23b" opacity="0.35"/>
+<rect x="316" y="64" width="268" height="120" rx="10" fill="#161b22" stroke="#e9a23b" stroke-width="1.5"/>
+<rect x="316" y="64" width="268" height="7" rx="3" fill="#e9a23b"/>
+<text x="332" y="98" font-size="11" fill="#e9a23b">02/12</text>
+<text x="332" y="122" font-size="15" font-weight="700" fill="#e9c46a">Code Theft Auto</text>
+<text x="332" y="146" font-size="12" fill="#c9d1d9">130+ students, 40+ teams</text>
+<text x="332" y="166" font-size="11.5" fill="#8b949e">TypeScript  live leaderboard</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="0.90s" repeatCount="indefinite"/><g transform="translate(752 124) skewY(-3.2) scale(0.97 1) translate(-752 -124)">
+<rect x="625" y="72" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="621.5" y="68" width="268" height="120" rx="10" fill="#2a9d8f" opacity="0.35"/>
+<rect x="618" y="64" width="268" height="120" rx="10" fill="#161b22" stroke="#2a9d8f" stroke-width="1.5"/>
+<rect x="618" y="64" width="268" height="7" rx="3" fill="#2a9d8f"/>
+<text x="634" y="98" font-size="11" fill="#2a9d8f">03/12</text>
+<text x="634" y="122" font-size="15" font-weight="700" fill="#e9c46a">Event Registration Portal</text>
+<text x="634" y="146" font-size="12" fill="#c9d1d9">200+ registrations handled</text>
+<text x="634" y="166" font-size="11.5" fill="#8b949e">TypeScript  GDG + CCC AKGEC</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="1.35s" repeatCount="indefinite"/><g transform="translate(148 270) skewY(3.2) scale(0.97 1) translate(-148 -270)">
+<rect x="21" y="218" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="17.5" y="214" width="268" height="120" rx="10" fill="#e76f51" opacity="0.35"/>
+<rect x="14" y="210" width="268" height="120" rx="10" fill="#161b22" stroke="#e76f51" stroke-width="1.5"/>
+<rect x="14" y="210" width="268" height="7" rx="3" fill="#e76f51"/>
+<text x="30" y="244" font-size="11" fill="#e76f51">04/12</text>
+<text x="30" y="268" font-size="15" font-weight="700" fill="#e9c46a">DMS Aarohi Musical Society</text>
+<text x="30" y="292" font-size="12" fill="#c9d1d9">Internship: 6 modules, admin CMS</text>
+<text x="30" y="312" font-size="11.5" fill="#8b949e">JavaScript  built end to end</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="1.80s" repeatCount="indefinite"/><g transform="translate(450 270) skewY(0) scale(1 1) translate(-450 -270)">
+<rect x="323" y="218" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="319.5" y="214" width="268" height="120" rx="10" fill="#e9a23b" opacity="0.35"/>
+<rect x="316" y="210" width="268" height="120" rx="10" fill="#161b22" stroke="#e9a23b" stroke-width="1.5"/>
+<rect x="316" y="210" width="268" height="7" rx="3" fill="#e9a23b"/>
+<text x="332" y="244" font-size="11" fill="#e9a23b">05/12</text>
+<text x="332" y="268" font-size="15" font-weight="700" fill="#e9c46a">StudyNotion</text>
+<text x="332" y="292" font-size="12" fill="#c9d1d9">Full MERN ed-tech platform</text>
+<text x="332" y="312" font-size="11.5" fill="#8b949e">MongoDB  Express  React  Node</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="2.25s" repeatCount="indefinite"/><g transform="translate(752 270) skewY(-3.2) scale(0.97 1) translate(-752 -270)">
+<rect x="625" y="218" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="621.5" y="214" width="268" height="120" rx="10" fill="#2a9d8f" opacity="0.35"/>
+<rect x="618" y="210" width="268" height="120" rx="10" fill="#161b22" stroke="#2a9d8f" stroke-width="1.5"/>
+<rect x="618" y="210" width="268" height="7" rx="3" fill="#2a9d8f"/>
+<text x="634" y="244" font-size="11" fill="#2a9d8f">06/12</text>
+<text x="634" y="268" font-size="15" font-weight="700" fill="#e9c46a">Medscraft Clinic Mgmt</text>
+<text x="634" y="292" font-size="12" fill="#c9d1d9">Clinic management web app</text>
+<text x="634" y="312" font-size="11.5" fill="#8b949e">JavaScript</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="2.70s" repeatCount="indefinite"/><g transform="translate(148 416) skewY(3.2) scale(0.97 1) translate(-148 -416)">
+<rect x="21" y="364" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="17.5" y="360" width="268" height="120" rx="10" fill="#e76f51" opacity="0.35"/>
+<rect x="14" y="356" width="268" height="120" rx="10" fill="#161b22" stroke="#e76f51" stroke-width="1.5"/>
+<rect x="14" y="356" width="268" height="7" rx="3" fill="#e76f51"/>
+<text x="30" y="390" font-size="11" fill="#e76f51">07/12</text>
+<text x="30" y="414" font-size="15" font-weight="700" fill="#e9c46a">GDG Admin Hub</text>
+<text x="30" y="438" font-size="12" fill="#c9d1d9">Admin panel for GDG events</text>
+<text x="30" y="458" font-size="11.5" fill="#8b949e">TypeScript</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="3.15s" repeatCount="indefinite"/><g transform="translate(450 416) skewY(0) scale(1 1) translate(-450 -416)">
+<rect x="323" y="364" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="319.5" y="360" width="268" height="120" rx="10" fill="#e9a23b" opacity="0.35"/>
+<rect x="316" y="356" width="268" height="120" rx="10" fill="#161b22" stroke="#e9a23b" stroke-width="1.5"/>
+<rect x="316" y="356" width="268" height="7" rx="3" fill="#e9a23b"/>
+<text x="332" y="390" font-size="11" fill="#e9a23b">08/12</text>
+<text x="332" y="414" font-size="15" font-weight="700" fill="#e9c46a">Kisan</text>
+<text x="332" y="438" font-size="12" fill="#c9d1d9">Web app built around farming</text>
+<text x="332" y="458" font-size="11.5" fill="#8b949e">HTML  CSS  JavaScript</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="3.60s" repeatCount="indefinite"/><g transform="translate(752 416) skewY(-3.2) scale(0.97 1) translate(-752 -416)">
+<rect x="625" y="364" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="621.5" y="360" width="268" height="120" rx="10" fill="#2a9d8f" opacity="0.35"/>
+<rect x="618" y="356" width="268" height="120" rx="10" fill="#161b22" stroke="#2a9d8f" stroke-width="1.5"/>
+<rect x="618" y="356" width="268" height="7" rx="3" fill="#2a9d8f"/>
+<text x="634" y="390" font-size="11" fill="#2a9d8f">09/12</text>
+<text x="634" y="414" font-size="15" font-weight="700" fill="#e9c46a">AgriSense</text>
+<text x="634" y="438" font-size="12" fill="#c9d1d9">Agriculture focused web app</text>
+<text x="634" y="458" font-size="11.5" fill="#8b949e">JavaScript</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="4.05s" repeatCount="indefinite"/><g transform="translate(148 562) skewY(3.2) scale(0.97 1) translate(-148 -562)">
+<rect x="21" y="510" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="17.5" y="506" width="268" height="120" rx="10" fill="#e76f51" opacity="0.35"/>
+<rect x="14" y="502" width="268" height="120" rx="10" fill="#161b22" stroke="#e76f51" stroke-width="1.5"/>
+<rect x="14" y="502" width="268" height="7" rx="3" fill="#e76f51"/>
+<text x="30" y="536" font-size="11" fill="#e76f51">10/12</text>
+<text x="30" y="560" font-size="15" font-weight="700" fill="#e9c46a">Justice Clear AI</text>
+<text x="30" y="584" font-size="12" fill="#c9d1d9">AI powered web app</text>
+<text x="30" y="604" font-size="11.5" fill="#8b949e">TypeScript</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="4.50s" repeatCount="indefinite"/><g transform="translate(450 562) skewY(0) scale(1 1) translate(-450 -562)">
+<rect x="323" y="510" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="319.5" y="506" width="268" height="120" rx="10" fill="#e9a23b" opacity="0.35"/>
+<rect x="316" y="502" width="268" height="120" rx="10" fill="#161b22" stroke="#e9a23b" stroke-width="1.5"/>
+<rect x="316" y="502" width="268" height="7" rx="3" fill="#e9a23b"/>
+<text x="332" y="536" font-size="11" fill="#e9a23b">11/12</text>
+<text x="332" y="560" font-size="15" font-weight="700" fill="#e9c46a">BuildOrbit</text>
+<text x="332" y="584" font-size="12" fill="#c9d1d9">Web app, live on Vercel</text>
+<text x="332" y="604" font-size="11.5" fill="#8b949e">TypeScript</text>
+</g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" begin="4.95s" repeatCount="indefinite"/><g transform="translate(752 562) skewY(-3.2) scale(0.97 1) translate(-752 -562)">
+<rect x="625" y="510" width="268" height="120" rx="10" fill="#010409" opacity="0.9"/>
+<rect x="621.5" y="506" width="268" height="120" rx="10" fill="#2a9d8f" opacity="0.35"/>
+<rect x="618" y="502" width="268" height="120" rx="10" fill="#161b22" stroke="#2a9d8f" stroke-width="1.5"/>
+<rect x="618" y="502" width="268" height="7" rx="3" fill="#2a9d8f"/>
+<text x="634" y="536" font-size="11" fill="#2a9d8f">12/12</text>
+<text x="634" y="560" font-size="15" font-weight="700" fill="#e9c46a">More on GitHub</text>
+<text x="634" y="584" font-size="12" fill="#c9d1d9">All my repositories</text>
+<text x="634" y="604" font-size="11.5" fill="#8b949e">github.com/lovevarshney2007</text>
+</g></g>
+</g>
+</svg>
