@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Love Varshney, Backend, MERN, Cloud">
+  <rect x="1" y="1" width="898" height="238" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 13a12 12 0 0 1 12-12h874a12 12 0 0 1 12 12v27H1z" fill="#21262d"/>
+  <circle cx="26" cy="21" r="6" fill="#e76f51"/>
+  <circle cx="48" cy="21" r="6" fill="#e9c46a"/>
+  <circle cx="70" cy="21" r="6" fill="#2a9d8f"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="450" y="26" text-anchor="middle" font-size="13" fill="#8b949e">love@varshney: ~</text>
+    <text x="32" y="82" font-size="18" fill="#2a9d8f">$ whoami</text>
+    <text x="32" y="140" font-size="52" font-weight="700" fill="#e9c46a">Love Varshney</text>
+    <text x="32" y="178" font-size="22" fill="#f4a261">Backend  |  MERN  |  Cloud</text>
+    <text x="32" y="214" font-size="16" fill="#e76f51">$ status --open-to-work</text>
+    <rect x="258" y="201" width="10" height="18" fill="#e76f51">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
+
